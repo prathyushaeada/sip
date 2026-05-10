@@ -1,0 +1,283 @@
+{
+  "info": {
+    "_postman_id": "70544619-3b8f-4c56-b05e-c724c3a2d6e2",
+    "name": "sip",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "52701457",
+    "_collection_link": "https://go.postman.co/collection/52701457-70544619-3b8f-4c56-b05e-c724c3a2d6e2?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "create investor",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"name\": \"Sai\",\r\n  \"email\": \"sai@example.com\",\r\n  \"pan\": \"SAIKM1234F\",\r\n  \"mobile\": \"9999999999\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8000/api/investors",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "investors"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "create fund",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"name\": \"SBI Blue Chip Fund\",\r\n  \"amc\": \"SBI AMC\",\r\n  \"category\": \"Large Cap\",\r\n  \"nav\": 500\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8000/api/funds",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "funds"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "process sip",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"name\": \"SBI Blue Chip Fund\",\r\n  \"amc\": \"SBI AMC\",\r\n  \"category\": \"Large Cap\",\r\n  \"nav\": 500\r\n}"
+        },
+        "url": {
+          "raw": "http://localhost:8000/api/sips/SIP001/process",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "sips",
+            "SIP001",
+            "process"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "get sip transactions",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8000/api/sips/SIP001/transactions",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "sips",
+            "SIP001",
+            "transactions"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "create sip",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"investorId\": \"INV001\",\r\n  \"fundId\": \"FUND001\",\r\n  \"amount\": 5000,\r\n  \"executionDate\": 10\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8000/api/sips",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "sips"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "get investor",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8000/api/investors/INV001",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "investors",
+            "INV001"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "get funds",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8000/api/funds",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "funds"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "get investor holdings",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8000/api/investors/INV001/holdings",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "investors",
+            "INV001",
+            "holdings"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "get investor net worth",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8000/api/investors/INV001/networth",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "investors",
+            "INV001",
+            "networth"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "get sip",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8000/api/sips/SIP001",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "sips",
+            "SIP001"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "update nav",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "\r\n{\r\n  \"nav\": 1700\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8000/api/funds/FUND001/nav",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "funds",
+            "FUND001",
+            "nav"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
